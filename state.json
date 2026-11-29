@@ -243,10 +243,6 @@
         "featureTitle": "פיניק: להציל את המפלצות",
         "url": "https://www.planetcinema.co.il/films/finnik-2/7853d2r"
       },
-      "8222s2r": {
-        "featureTitle": "קלייפייס",
-        "url": "https://www.planetcinema.co.il/films/clayface/8222s2r"
-      },
       "8263s2r": {
         "featureTitle": "תמונות יפואיות 2",
         "url": "https://www.planetcinema.co.il/films/jaffa-2/8263s2r"
@@ -314,7 +310,7 @@
     }
   },
   "horizon": {
-    "1072": "2026-12-18"
+    "1072": "2026-12-19"
   },
   "watch_seen": {
     "1072:7460s2r": [
