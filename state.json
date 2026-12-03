@@ -1,14 +1,6 @@
 {
   "feeds": {
     "coming-soon": {
-      "7879s2r": {
-        "featureTitle": "הנוקמים: עלייתו של ד\"ר דום",
-        "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r"
-      },
-      "8754s2r": {
-        "featureTitle": "ליידי נאסקה",
-        "url": "https://www.planetcinema.co.il/films/lady-nazca/8754s2r"
-      },
       "8723s2r": {
         "featureTitle": "״על המפה״ הקרנה ופאנל עם הבמאי והשחקנים",
         "url": "https://www.planetcinema.co.il/films/on-the-map/8723s2r"
@@ -78,6 +70,10 @@
       "8181s2r": {
         "featureTitle": "פגוש את הכלה",
         "url": "https://www.planetcinema.co.il/films/focker-in-law/8181s2r"
+      },
+      "7879s2r": {
+        "featureTitle": "הנוקמים: עלייתו של ד\"ר דום",
+        "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r"
       },
       "8105s2r": {
         "featureTitle": "חולית: חלק שלישי",
@@ -167,14 +163,6 @@
         "featureTitle": "הכריסטופרים",
         "url": "https://www.planetcinema.co.il/films/the-christophers/8311s2r"
       },
-      "8191s2r": {
-        "featureTitle": "וולפגנג",
-        "url": "https://www.planetcinema.co.il/films/wolfgang/8191s2r"
-      },
-      "8380s2r": {
-        "featureTitle": "וושינגטון הצעיר",
-        "url": "https://www.planetcinema.co.il/films/young-washington/8380s2r"
-      },
       "8620s2r": {
         "featureTitle": "לאן",
         "url": "https://www.planetcinema.co.il/films/where-to/8620s2r"
@@ -186,10 +174,6 @@
       "8702d2r": {
         "featureTitle": "סודות פארק הדינוזאורים",
         "url": "https://www.planetcinema.co.il/films/jurassic-pet-the-lost-secret/8702d2r"
-      },
-      "8703s2r": {
-        "featureTitle": "שיעור באהבה",
-        "url": "https://www.planetcinema.co.il/films/love-in-separate-beds/8703s2r"
       },
       "8672s2r1": {
         "featureTitle": "האגר - ארץ - שיח יוצרים",
@@ -207,14 +191,6 @@
         "featureTitle": "הבדחן",
         "url": "https://www.planetcinema.co.il/films/the-wedding-entertainer-the-tale-of-moishe-badhan/8577s2r"
       },
-      "8655s2r": {
-        "featureTitle": "החיה",
-        "url": "https://www.planetcinema.co.il/films/the-beast/8655s2r"
-      },
-      "8604s2r": {
-        "featureTitle": "הכישרון של גברת הייסמית'",
-        "url": "https://www.planetcinema.co.il/films/a-talent-for-murder/8604s2r"
-      },
       "8700s2r": {
         "featureTitle": "הנמלט",
         "url": "https://www.planetcinema.co.il/films/the-mongoose/8700s2r"
@@ -222,18 +198,6 @@
       "8340s2r": {
         "featureTitle": "יער פרא",
         "url": "https://www.planetcinema.co.il/films/wildwood/8340s2r"
-      },
-      "8701s2r": {
-        "featureTitle": "מחר יהיה טוב",
-        "url": "https://www.planetcinema.co.il/films/cycle-of-time/8701s2r"
-      },
-      "8344s2r": {
-        "featureTitle": "סקרוג'",
-        "url": "https://www.planetcinema.co.il/films/ebenezer/8344s2r"
-      },
-      "8566s2r": {
-        "featureTitle": "ראמאיאנה: אגדה עולה",
-        "url": "https://www.planetcinema.co.il/films/ramayana-rise-of-a-legend/8566s2r"
       },
       "8161s2r": {
         "featureTitle": "סוס פרא תשע",
@@ -247,21 +211,9 @@
         "featureTitle": "בעל בהזמנה",
         "url": "https://www.planetcinema.co.il/films/wicker/8667s2r"
       },
-      "8634s2r": {
-        "featureTitle": "שם קוד טהרן",
-        "url": "https://www.planetcinema.co.il/films/the-fix/8634s2r"
-      },
-      "8467s2r": {
-        "featureTitle": "עלי ג'י: אני מי?",
-        "url": "https://www.planetcinema.co.il/films/ali-g-who-iz-i/8467s2r"
-      },
       "7853d2r": {
         "featureTitle": "פיניק: להציל את המפלצות",
         "url": "https://www.planetcinema.co.il/films/finnik-2/7853d2r"
-      },
-      "8263s2r": {
-        "featureTitle": "תמונות יפואיות 2",
-        "url": "https://www.planetcinema.co.il/films/jaffa-2/8263s2r"
       },
       "8590s2r": {
         "featureTitle": "האהבות שלנו",
@@ -275,17 +227,9 @@
         "featureTitle": "חולית: חלק שלישי - הרצאה ברוסית",
         "url": "https://www.planetcinema.co.il/films/dune-part-three-ru/8105s2r1"
       },
-      "8485s2r1": {
-        "featureTitle": "Heart of the Beast - СЕРДЦЕ ЗВЕРЯ",
-        "url": "https://www.planetcinema.co.il/films/heart-of-the-beast-/8485s2r1"
-      },
       "8484s2r": {
         "featureTitle": "אספן המשאלות",
         "url": "https://www.planetcinema.co.il/films/land-of-someitmes/8484s2r"
-      },
-      "8551s2r": {
-        "featureTitle": "בחורים טובים 3",
-        "url": "https://www.planetcinema.co.il/films/matchmaking-3/8551s2r"
       },
       "8485s2r": {
         "featureTitle": "בלב הפרא",
@@ -307,10 +251,6 @@
         "featureTitle": "טד החוקר ומנורת הקסמים",
         "url": "https://www.planetcinema.co.il/films/tad-and-the-magic-lamp/8473d2r"
       },
-      "8402s2r": {
-        "featureTitle": "עצמאות",
-        "url": "https://www.planetcinema.co.il/films/tell-me-everything/8402s2r"
-      },
       "7942d2r": {
         "featureTitle": "דג ושמו באסה",
         "url": "https://www.planetcinema.co.il/films/the-pout-pout-fish/7942d2r"
@@ -330,19 +270,11 @@
       "7784s2r": {
         "featureTitle": "צעצוע של סיפור 5",
         "url": "https://www.planetcinema.co.il/films/toy-story-5/7784s2r"
-      },
-      "8232s2r": {
-        "featureTitle": "קופה ראשית",
-        "url": "https://www.planetcinema.co.il/films/kupa-rashit/8232s2r"
-      },
-      "6777s2r": {
-        "featureTitle": "פינק ליידי",
-        "url": "https://www.planetcinema.co.il/films/pink-lady/6777s2r"
       }
     }
   },
   "horizon": {
-    "1072": "2026-12-22"
+    "1072": "2026-12-23"
   },
   "watch_seen": {
     "1072:7460s2r": [
@@ -355,7 +287,6 @@
     ],
     "1072:8105s2r": [],
     "private:1072:7460s2r": [
-      "2026-12-02",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
