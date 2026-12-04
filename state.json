@@ -87,10 +87,6 @@
         "featureTitle": "חולית: חלק שני",
         "url": "https://www.planetcinema.co.il/films/dune-2/8640s2r"
       },
-      "8559s2r1": {
-        "featureTitle": "RAMMSTEIN - LIVE IN MEXICO CITY- RU",
-        "url": "https://www.planetcinema.co.il/films/rammstein-live-in-mexico-city-ru/8559s2r1"
-      },
       "8746s2r": {
         "featureTitle": "אליז תחת השפעה",
         "url": "https://www.planetcinema.co.il/films/vanishing-goats/8746s2r"
@@ -274,7 +270,7 @@
     }
   },
   "horizon": {
-    "1072": "2026-12-23"
+    "1072": "2026-12-24"
   },
   "watch_seen": {
     "1072:7460s2r": [
