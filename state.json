@@ -1,10 +1,6 @@
 {
   "feeds": {
     "coming-soon": {
-      "8723s2r": {
-        "featureTitle": "״על המפה״ הקרנה ופאנל עם הבמאי והשחקנים",
-        "url": "https://www.planetcinema.co.il/films/on-the-map/8723s2r"
-      },
       "8313s2r": {
         "featureTitle": "מלך הדבורים",
         "url": "https://www.planetcinema.co.il/films/the-rivals-of-amziah-king/8313s2r"
@@ -258,7 +254,7 @@
     }
   },
   "horizon": {
-    "1072": "2026-12-25"
+    "1072": "2026-12-26"
   },
   "watch_seen": {
     "1072:7460s2r": [
