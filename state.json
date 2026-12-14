@@ -91,10 +91,6 @@
       }
     },
     "now-playing": {
-      "8181s2r": {
-        "featureTitle": "פגוש את הכלה",
-        "url": "https://www.planetcinema.co.il/films/focker-in-law/8181s2r"
-      },
       "7879s2r": {
         "featureTitle": "הנוקמים: עלייתו של ד\"ר דום",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r"
@@ -187,6 +183,10 @@
         "featureTitle": "נעלמת ללא עקבות",
         "url": "https://www.planetcinema.co.il/films/protector/8704s2r"
       },
+      "8181s2r": {
+        "featureTitle": "פגוש את הכלה",
+        "url": "https://www.planetcinema.co.il/films/focker-in-law/8181s2r"
+      },
       "8528s2r": {
         "featureTitle": "קלאב קיד",
         "url": "https://www.planetcinema.co.il/films/club-kid/8528s2r"
@@ -206,10 +206,6 @@
       "7803s2r": {
         "featureTitle": "משחקי הרעב: זריחה על האסיף",
         "url": "https://www.planetcinema.co.il/films/the-hunger-games-sunrise-on-the-reaping/7803s2r"
-      },
-      "8702d2r": {
-        "featureTitle": "סודות פארק הדינוזאורים",
-        "url": "https://www.planetcinema.co.il/films/jurassic-pet-the-lost-secret/8702d2r"
       },
       "8672s2r1": {
         "featureTitle": "האגר - ארץ - שיח יוצרים",
@@ -274,6 +270,10 @@
       "8023s2r": {
         "featureTitle": "מיניונים ומפלצות",
         "url": "https://www.planetcinema.co.il/films/minions-monsters/8023s2r"
+      },
+      "7784s2r": {
+        "featureTitle": "צעצוע של סיפור 5",
+        "url": "https://www.planetcinema.co.il/films/toy-story-5/7784s2r"
       }
     }
   },
