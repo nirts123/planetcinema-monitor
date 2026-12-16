@@ -29,6 +29,10 @@
         "featureTitle": "טורף",
         "url": "https://www.planetcinema.co.il/films/hungry/8784s2r"
       },
+      "8806s2r": {
+        "featureTitle": "סולו מאמא",
+        "url": "https://www.planetcinema.co.il/films/solomamma/8806s2r"
+      },
       "8414s2r": {
         "featureTitle": "קללת איש הזאב",
         "url": "https://www.planetcinema.co.il/films/werwulf/8414s2r"
@@ -65,6 +69,10 @@
         "featureTitle": "הכוורן 2",
         "url": "https://www.planetcinema.co.il/films/2-the-beekeeper/8738s2r"
       },
+      "8759s2r": {
+        "featureTitle": "הרשי",
+        "url": "https://www.planetcinema.co.il/films/hershey/8759s2r"
+      },
       "8524s2r": {
         "featureTitle": "מינוטאור",
         "url": "https://www.planetcinema.co.il/films/minotaur/8524s2r"
@@ -94,10 +102,6 @@
       "7879s2r": {
         "featureTitle": "הנוקמים: עלייתו של ד\"ר דום",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r"
-      },
-      "7879s2r2": {
-        "featureTitle": "הנוקמים - ההקרנה של איתי מרשל",
-        "url": "https://www.planetcinema.co.il/films/itai-avengers-doomsday/7879s2r2"
       },
       "8105s2r": {
         "featureTitle": "חולית: חלק שלישי",
@@ -143,10 +147,6 @@
         "featureTitle": "עצום!",
         "url": "https://www.planetcinema.co.il/films/behemoth/8441s2r"
       },
-      "7310d2r": {
-        "featureTitle": "שועל וארנבת מצילים את היער",
-        "url": "https://www.planetcinema.co.il/films/fox-and-hare-save-the-forest/7310d2r"
-      },
       "8661s2r": {
         "featureTitle": "לראות את הכל",
         "url": "https://www.planetcinema.co.il/films/you-can-see-everything/8661s2r"
@@ -186,10 +186,6 @@
       "7685d2r": {
         "featureTitle": "וונדר-דוג",
         "url": "https://www.planetcinema.co.il/films/charlie-the-wonderdog/7685d2r"
-      },
-      "8029d2r": {
-        "featureTitle": "מרגלים מהאגדות",
-        "url": "https://www.planetcinema.co.il/films/spinned/8029d2r"
       },
       "8473d2r": {
         "featureTitle": "טד החוקר ומנורת הקסמים",
