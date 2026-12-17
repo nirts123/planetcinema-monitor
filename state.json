@@ -13,10 +13,6 @@
         "featureTitle": "גירושים: סיפור אהבה",
         "url": "https://www.planetcinema.co.il/films/8785s2r/8785s2r"
       },
-      "8394s2r": {
-        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
-        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
-      },
       "8594s2r": {
         "featureTitle": "הכייס האחרון בניו יורק",
         "url": "https://www.planetcinema.co.il/films/the-only-living-pickpocket-in-new-york/8594s2r"
@@ -33,10 +29,6 @@
         "featureTitle": "סולו מאמא",
         "url": "https://www.planetcinema.co.il/films/solomamma/8806s2r"
       },
-      "8414s2r": {
-        "featureTitle": "קללת איש הזאב",
-        "url": "https://www.planetcinema.co.il/films/werwulf/8414s2r"
-      },
       "8783s2r": {
         "featureTitle": "שתי פנים",
         "url": "https://www.planetcinema.co.il/films/prima-facie/8783s2r"
@@ -44,6 +36,10 @@
       "8756s2r": {
         "featureTitle": "אבודים בבולטימור",
         "url": "https://www.planetcinema.co.il/films/the-baltimorons/8756s2r"
+      },
+      "8394s2r": {
+        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
+        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
       },
       "8246s2r": {
         "featureTitle": "פיורד",
@@ -64,6 +60,10 @@
       "8753s2r": {
         "featureTitle": "מלאכותי",
         "url": "https://www.planetcinema.co.il/films/artificial/8753s2r"
+      },
+      "8414s2r": {
+        "featureTitle": "קללת איש הזאב",
+        "url": "https://www.planetcinema.co.il/films/werwulf/8414s2r"
       },
       "8738s2r": {
         "featureTitle": "הכוורן 2",
