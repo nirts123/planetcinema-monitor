@@ -5,41 +5,13 @@
         "featureTitle": "МСТИТЕЛИ: ДОКТОР ДУМ - Avengers: Doomsda",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r1"
       },
-      "8392s2r": {
-        "featureTitle": "אנגרי בירדס הסרט 3",
-        "url": "https://www.planetcinema.co.il/films/the-angry-birds-movie-3/8392s2r"
-      },
-      "8785s2r": {
-        "featureTitle": "גירושים: סיפור אהבה",
-        "url": "https://www.planetcinema.co.il/films/8785s2r/8785s2r"
-      },
-      "8594s2r": {
-        "featureTitle": "הכייס האחרון בניו יורק",
-        "url": "https://www.planetcinema.co.il/films/the-only-living-pickpocket-in-new-york/8594s2r"
-      },
-      "8782s2r": {
-        "featureTitle": "ואהבת",
-        "url": "https://www.planetcinema.co.il/films/thou-shalt-love/8782s2r"
-      },
-      "8784s2r": {
-        "featureTitle": "טורף",
-        "url": "https://www.planetcinema.co.il/films/hungry/8784s2r"
-      },
-      "8806s2r": {
-        "featureTitle": "סולו מאמא",
-        "url": "https://www.planetcinema.co.il/films/solomamma/8806s2r"
-      },
-      "8783s2r": {
-        "featureTitle": "שתי פנים",
-        "url": "https://www.planetcinema.co.il/films/prima-facie/8783s2r"
-      },
       "8756s2r": {
         "featureTitle": "אבודים בבולטימור",
         "url": "https://www.planetcinema.co.il/films/the-baltimorons/8756s2r"
       },
-      "8394s2r": {
-        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
-        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
+      "8809s2r": {
+        "featureTitle": "הבריחה מקאבול",
+        "url": "https://www.planetcinema.co.il/films/13-jours-13-nuits/8809s2r"
       },
       "8246s2r": {
         "featureTitle": "פיורד",
@@ -73,6 +45,10 @@
         "featureTitle": "הרשי",
         "url": "https://www.planetcinema.co.il/films/hershey/8759s2r"
       },
+      "8500s2r": {
+        "featureTitle": "פריים- טיים",
+        "url": "https://www.planetcinema.co.il/films/primetime/8500s2r"
+      },
       "8524s2r": {
         "featureTitle": "מינוטאור",
         "url": "https://www.planetcinema.co.il/films/minotaur/8524s2r"
@@ -99,6 +75,46 @@
       }
     },
     "now-playing": {
+      "8394s2r": {
+        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
+        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
+      },
+      "8392s2r": {
+        "featureTitle": "אנגרי בירדס הסרט 3",
+        "url": "https://www.planetcinema.co.il/films/the-angry-birds-movie-3/8392s2r"
+      },
+      "8785s2r": {
+        "featureTitle": "גירושים: סיפור אהבה",
+        "url": "https://www.planetcinema.co.il/films/8785s2r/8785s2r"
+      },
+      "8594s2r": {
+        "featureTitle": "הכייס האחרון בניו יורק",
+        "url": "https://www.planetcinema.co.il/films/the-only-living-pickpocket-in-new-york/8594s2r"
+      },
+      "8782s2r": {
+        "featureTitle": "ואהבת",
+        "url": "https://www.planetcinema.co.il/films/thou-shalt-love/8782s2r"
+      },
+      "8784s2r": {
+        "featureTitle": "טורף",
+        "url": "https://www.planetcinema.co.il/films/hungry/8784s2r"
+      },
+      "8806s2r": {
+        "featureTitle": "סולו מאמא",
+        "url": "https://www.planetcinema.co.il/films/solomamma/8806s2r"
+      },
+      "8808s2r": {
+        "featureTitle": "קינג",
+        "url": "https://www.planetcinema.co.il/films/king/8808s2r"
+      },
+      "8783s2r": {
+        "featureTitle": "שתי פנים",
+        "url": "https://www.planetcinema.co.il/films/prima-facie/8783s2r"
+      },
+      "8105s2r1": {
+        "featureTitle": "ПРЕМЬЕРА ФИЛЬМА «ДЮНА: ЧАСТЬ ТРЕТЬЯ» И О",
+        "url": "https://www.planetcinema.co.il/films/dune-part-three-ru/8105s2r1"
+      },
       "7879s2r": {
         "featureTitle": "הנוקמים: עלייתו של ד\"ר דום",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r"
@@ -159,10 +175,6 @@
         "featureTitle": "קלאב קיד",
         "url": "https://www.planetcinema.co.il/films/club-kid/8528s2r"
       },
-      "8311s2r": {
-        "featureTitle": "הכריסטופרים",
-        "url": "https://www.planetcinema.co.il/films/the-christophers/8311s2r"
-      },
       "7803s2r": {
         "featureTitle": "משחקי הרעב: זריחה על האסיף",
         "url": "https://www.planetcinema.co.il/films/the-hunger-games-sunrise-on-the-reaping/7803s2r"
@@ -182,6 +194,10 @@
       "7685d2r": {
         "featureTitle": "וונדר-דוג",
         "url": "https://www.planetcinema.co.il/films/charlie-the-wonderdog/7685d2r"
+      },
+      "8093d2r": {
+        "featureTitle": "מפרץ ההרפתקאות: אי הדינוזאורים",
+        "url": "https://www.planetcinema.co.il/films/paw-patrol-the-dino-movie/8093d2r"
       }
     }
   },
