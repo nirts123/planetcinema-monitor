@@ -45,6 +45,10 @@
         "featureTitle": "הרשי",
         "url": "https://www.planetcinema.co.il/films/hershey/8759s2r"
       },
+      "8672s2r": {
+        "featureTitle": "האגר - ארץ",
+        "url": "https://www.planetcinema.co.il/films/hager-land/8672s2r"
+      },
       "8500s2r": {
         "featureTitle": "פריים- טיים",
         "url": "https://www.planetcinema.co.il/films/primetime/8500s2r"
@@ -123,17 +127,9 @@
         "featureTitle": "חולית: חלק שלישי",
         "url": "https://www.planetcinema.co.il/films/dune-part-three/8105s2r"
       },
-      "8313s2r": {
-        "featureTitle": "מלך הדבורים",
-        "url": "https://www.planetcinema.co.il/films/the-rivals-of-amziah-king/8313s2r"
-      },
       "8624s2r": {
         "featureTitle": "פנתר כפול",
         "url": "https://www.planetcinema.co.il/films/panther/8624s2r"
-      },
-      "8746s2r": {
-        "featureTitle": "אליז תחת השפעה",
-        "url": "https://www.planetcinema.co.il/films/vanishing-goats/8746s2r"
       },
       "8531s2r": {
         "featureTitle": "אני רוקי",
@@ -151,17 +147,9 @@
         "featureTitle": "חתול תעלול: הסרט",
         "url": "https://www.planetcinema.co.il/films/the-cat-in-the-hat/7482d2r"
       },
-      "8754s2r": {
-        "featureTitle": "ליידי נאסקה",
-        "url": "https://www.planetcinema.co.il/films/lady-nazca/8754s2r"
-      },
       "8346s2r": {
         "featureTitle": "מי מפחד מסנטה? 2",
         "url": "https://www.planetcinema.co.il/films/violent-night-2/8346s2r"
-      },
-      "8441s2r": {
-        "featureTitle": "עצום!",
-        "url": "https://www.planetcinema.co.il/films/behemoth/8441s2r"
       },
       "8661s2r": {
         "featureTitle": "לראות את הכל",
