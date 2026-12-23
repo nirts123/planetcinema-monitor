@@ -1,10 +1,6 @@
 {
   "feeds": {
     "coming-soon": {
-      "7879s2r1": {
-        "featureTitle": "МСТИТЕЛИ: ДОКТОР ДУМ - Avengers: Doomsda",
-        "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r1"
-      },
       "8756s2r": {
         "featureTitle": "אבודים בבולטימור",
         "url": "https://www.planetcinema.co.il/films/the-baltimorons/8756s2r"
@@ -91,6 +87,10 @@
       }
     },
     "now-playing": {
+      "7879s2r1": {
+        "featureTitle": "МСТИТЕЛИ: ДОКТОР ДУМ - Avengers: Doomsda",
+        "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r1"
+      },
       "8394s2r": {
         "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
         "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
