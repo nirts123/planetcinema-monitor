@@ -1,6 +1,10 @@
 {
   "feeds": {
     "coming-soon": {
+      "8394s2r1": {
+        "featureTitle": "ДЖУМАНДЖИ 4 - Jumanji: Open World",
+        "url": "https://www.planetcinema.co.il/films/-4-jumanji-open-world/8394s2r1"
+      },
       "8756s2r": {
         "featureTitle": "אבודים בבולטימור",
         "url": "https://www.planetcinema.co.il/films/the-baltimorons/8756s2r"
@@ -17,9 +21,17 @@
         "featureTitle": "תהילה מאוחרת",
         "url": "https://www.planetcinema.co.il/films/late-fame/8779s2r"
       },
+      "8392s2r1": {
+        "featureTitle": "ANGRY BIRDS 3 В КИНО - The Angry Birds m",
+        "url": "https://www.planetcinema.co.il/films/angry-birds-3-the-angry-birds-m/8392s2r1"
+      },
       "8741s2r": {
         "featureTitle": "הבכורה",
         "url": "https://www.planetcinema.co.il/films/the-debut/8741s2r"
+      },
+      "8817s2r": {
+        "featureTitle": "ההצגה חייבת להימשך",
+        "url": "https://www.planetcinema.co.il/films/comedie-francaise/8817s2r"
       },
       "8778s2r": {
         "featureTitle": "מטולטלת",
@@ -41,6 +53,26 @@
         "featureTitle": "יוגלי",
         "url": "https://www.planetcinema.co.il/films/yugly/8736d2r"
       },
+      "7877s2r": {
+        "featureTitle": "ימי ראשון",
+        "url": "https://www.planetcinema.co.il/films/sundays/7877s2r"
+      },
+      "8818s2r": {
+        "featureTitle": "עכשיו הזמן לאהבה",
+        "url": "https://www.planetcinema.co.il/films/une-point-damour/8818s2r"
+      },
+      "8819s2r": {
+        "featureTitle": "צרות של עשירים",
+        "url": "https://www.planetcinema.co.il/films/rich-flu/8819s2r"
+      },
+      "8820s2r": {
+        "featureTitle": "איש השעה",
+        "url": "https://www.planetcinema.co.il/films/a-man-of-his-time/8820s2r"
+      },
+      "8737s2r": {
+        "featureTitle": "אלסינור",
+        "url": "https://www.planetcinema.co.il/films/elsinore/8737s2r"
+      },
       "8759s2r": {
         "featureTitle": "הרשי",
         "url": "https://www.planetcinema.co.il/films/hershey/8759s2r"
@@ -52,6 +84,10 @@
       "8672s2r": {
         "featureTitle": "האגר - ארץ",
         "url": "https://www.planetcinema.co.il/films/hager-land/8672s2r"
+      },
+      "8822s2r": {
+        "featureTitle": "העולם ירעד",
+        "url": "https://www.planetcinema.co.il/films/the-world-will-tremble/8822s2r"
       },
       "8814s2r": {
         "featureTitle": "סלייגראונד",
@@ -80,6 +116,10 @@
       "8747s2r": {
         "featureTitle": "מלחמת הכוכבים - חגיגות 50 שנה",
         "url": "https://www.planetcinema.co.il/films/star-wars-50-annniversary/8747s2r"
+      },
+      "8821s2r": {
+        "featureTitle": "קיי פופ סופרסטאר",
+        "url": "https://www.planetcinema.co.il/films/k-pop-superstar/8821s2r"
       },
       "8780s2r": {
         "featureTitle": "מלחמת הכוכבים: סטאר-פייטר",
