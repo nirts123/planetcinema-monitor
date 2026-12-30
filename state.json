@@ -21,10 +21,6 @@
         "featureTitle": "קללת איש הזאב",
         "url": "https://www.planetcinema.co.il/films/werwulf/8414s2r"
       },
-      "8736d2r1": {
-        "featureTitle": "יוגלי - הקרנה מיוחדת עם קווין רובין וקים",
-        "url": "https://www.planetcinema.co.il/films/yugly-kevin-kim/8736d2r1"
-      },
       "8738s2r": {
         "featureTitle": "הכוורן 2",
         "url": "https://www.planetcinema.co.il/films/2-the-beekeeper/8738s2r"
@@ -118,6 +114,10 @@
       "7879s2r1": {
         "featureTitle": "МСТИТЕЛИ: ДОКТОР ДУМ - Avengers: Doomsda",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r1"
+      },
+      "8736d2r1": {
+        "featureTitle": "יוגלי - הקרנה מיוחדת עם קווין רובין וקים",
+        "url": "https://www.planetcinema.co.il/films/yugly-kevin-kim/8736d2r1"
       },
       "8392s2r1": {
         "featureTitle": "ANGRY BIRDS 3 В КИНО - The Angry Birds m",
@@ -254,10 +254,6 @@
       "8093d2r": {
         "featureTitle": "מפרץ ההרפתקאות: אי הדינוזאורים",
         "url": "https://www.planetcinema.co.il/films/paw-patrol-the-dino-movie/8093d2r"
-      },
-      "7365s2r": {
-        "featureTitle": "הטורף: שטח פראי",
-        "url": "https://www.planetcinema.co.il/films/predator-badlands/7365s2r"
       }
     }
   },
