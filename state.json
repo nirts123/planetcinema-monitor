@@ -21,6 +21,10 @@
         "featureTitle": "קללת איש הזאב",
         "url": "https://www.planetcinema.co.il/films/werwulf/8414s2r"
       },
+      "8825s2r": {
+        "featureTitle": "שיגעון של חברים 5",
+        "url": "https://www.planetcinema.co.il/films/golmaal-5/8825s2r"
+      },
       "8738s2r": {
         "featureTitle": "הכוורן 2",
         "url": "https://www.planetcinema.co.il/films/2-the-beekeeper/8738s2r"
@@ -115,6 +119,14 @@
         "featureTitle": "אבודים בבולטימור",
         "url": "https://www.planetcinema.co.il/films/the-baltimorons/8756s2r"
       },
+      "8394s2r": {
+        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
+        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
+      },
+      "8246s2r": {
+        "featureTitle": "פיורד",
+        "url": "https://www.planetcinema.co.il/films/fjord/8246s2r"
+      },
       "7879s2r1": {
         "featureTitle": "МСТИТЕЛИ: ДОКТОР ДУМ - Avengers: Doomsda",
         "url": "https://www.planetcinema.co.il/films/avengers-doomsday/7879s2r1"
@@ -131,17 +143,9 @@
         "featureTitle": "ДЖУМАНДЖИ 4 - Jumanji: Open World",
         "url": "https://www.planetcinema.co.il/films/-4-jumanji-open-world/8394s2r1"
       },
-      "8394s2r": {
-        "featureTitle": "ג׳ומנג׳י: הבריחה הגדולה",
-        "url": "https://www.planetcinema.co.il/films/jumanji-open-world/8394s2r"
-      },
       "8809s2r": {
         "featureTitle": "הבריחה מקאבול",
         "url": "https://www.planetcinema.co.il/films/13-jours-13-nuits/8809s2r"
-      },
-      "8246s2r": {
-        "featureTitle": "פיורד",
-        "url": "https://www.planetcinema.co.il/films/fjord/8246s2r"
       },
       "8779s2r": {
         "featureTitle": "תהילה מאוחרת",
@@ -254,6 +258,10 @@
       "8093d2r": {
         "featureTitle": "מפרץ ההרפתקאות: אי הדינוזאורים",
         "url": "https://www.planetcinema.co.il/films/paw-patrol-the-dino-movie/8093d2r"
+      },
+      "6": {
+        "featureTitle": "כללי",
+        "url": "https://www.planetcinema.co.il/films/general/6"
       }
     }
   },
